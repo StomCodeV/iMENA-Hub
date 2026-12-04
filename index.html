@@ -288,6 +288,11 @@ button{font:inherit;cursor:pointer;border:none;background:none}
 .product-item .p-name{
   font-weight:600;font-size:15px;letter-spacing:-.005em;
 }
+.product-item .p-cat{
+  font-size:9.5px;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--cyan);opacity:.9;
+  margin-bottom:-4px;
+}
 .product-item .p-desc{
   font-size:12px;color:var(--muted-2);line-height:1.5;
 }
@@ -635,11 +640,12 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   <div class="item" data-i="2"><span class="num">03</span><span>About</span><span class="dot"></span></div>
   <div class="item" data-i="3"><span class="num">04</span><span>Ecosystem</span><span class="dot"></span></div>
   <div class="item" data-i="4"><span class="num">05</span><span>Products</span><span class="dot"></span></div>
-  <div class="item" data-i="5"><span class="num">06</span><span>Vision</span><span class="dot"></span></div>
-  <div class="item" data-i="6"><span class="num">07</span><span>Founder</span><span class="dot"></span></div>
-  <div class="item" data-i="7"><span class="num">08</span><span>Contact</span><span class="dot"></span></div>
-  <div class="item" data-i="8"><span class="num">09</span><span>Partner</span><span class="dot"></span></div>
-  <div class="item" data-i="9"><span class="num">10</span><span>Support</span><span class="dot"></span></div>
+  <div class="item" data-i="5"><span class="num">06</span><span>Projects</span><span class="dot"></span></div>
+  <div class="item" data-i="6"><span class="num">07</span><span>Vision</span><span class="dot"></span></div>
+  <div class="item" data-i="7"><span class="num">08</span><span>Founder</span><span class="dot"></span></div>
+  <div class="item" data-i="8"><span class="num">09</span><span>Contact</span><span class="dot"></span></div>
+  <div class="item" data-i="9"><span class="num">10</span><span>Partner</span><span class="dot"></span></div>
+  <div class="item" data-i="10"><span class="num">11</span><span>Support</span><span class="dot"></span></div>
 </div>
 
 <nav id="nav">
@@ -650,6 +656,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
     <a href="#about">About</a>
     <a href="#ecosystem">Ecosystem</a>
     <a href="#products">Products</a>
+    <a href="#projects">Projects</a>
     <a href="#vision">Vision</a>
     <a href="#founder">Founder</a>
     <a href="#partner">Partner</a>
@@ -723,67 +730,110 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   <section class="panel" id="products" data-i="4">
     <div class="glass">
       <span class="eyebrow">What We Build</span>
-      <h2>Digital products that solve real problems.</h2>
-      <p>Each product is live and used in the field. Explore them below.</p>
+      <h2>Platforms built to solve real problems.</h2>
+      <p>Our core portfolio spans education, AI, software, productivity, and school management. Explore each platform below.</p>
       <div class="products-list">
+
         <div class="product-item">
+          <div class="p-cat">Education &amp; EdTech</div>
           <div class="p-head"><span class="p-name">iMENA Learn</span></div>
-          <div class="p-desc">iMENA Learn is a practical digital skills program designed to help future teachers become confident with technology. — 54+ learners trained across 4+ institutions.</div>
-          <a class="view-btn" href="https://imenalearn.vercel.app/" target="_blank" rel="noopener">View Project</a>
+          <div class="p-desc">Digital skills training, AI and educational technology for future teachers.</div>
+          <a class="view-btn" href="https://imenalearn.vercel.app/" target="_blank" rel="noopener">Open Platform</a>
         </div>
+
         <div class="product-item">
+          <div class="p-cat">Software &amp; Development</div>
           <div class="p-head"><span class="p-name">iMENA Lab</span></div>
-          <div class="p-desc">iMENA Lab builds 3D websites, mobile apps, and custom platforms that captivate, convert, and scale — designed the way you want.</div>
-          <a class="view-btn" href="https://imena-lab.vercel.app/" target="_blank" rel="noopener">View Project</a>
+          <div class="p-desc">Website development, software, digital products and creative technology.</div>
+          <a class="view-btn" href="https://imena-lab.vercel.app/" target="_blank" rel="noopener">Open Platform</a>
         </div>
+
         <div class="product-item">
+          <div class="p-cat">Digital Productivity</div>
+          <div class="p-head"><span class="p-name">iMENA Drive</span></div>
+          <div class="p-desc">Digital file storage and management.</div>
+          <a class="view-btn" href="https://imenadrive.vercel.app/" target="_blank" rel="noopener">Open Platform</a>
+        </div>
+
+        <div class="product-item">
+          <div class="p-cat">Career Technology</div>
           <div class="p-head"><span class="p-name">iMENA CV Builder</span></div>
-          <div class="p-desc">Professional CV toolkit that helps job seekers build clean, modern resumes in minutes.</div>
-          <a class="view-btn" href="https://imena-cv-builder.vercel.app/" target="_blank" rel="noopener">View Project</a>
+          <div class="p-desc">Tools for creating professional CVs and resumes.</div>
+          <a class="view-btn" href="https://imena-cv-builder.vercel.app/" target="_blank" rel="noopener">Open Platform</a>
         </div>
+
         <div class="product-item">
+          <div class="p-cat">Education Technology</div>
+          <div class="p-head"><span class="p-name">Ishuri Online</span></div>
+          <div class="p-desc">An online education platform.</div>
+          <a class="view-btn" href="http://ishuri-online.vercel.app/" target="_blank" rel="noopener">Open Platform</a>
+        </div>
+
+        <div class="product-item">
+          <div class="p-cat">Assessment Technology</div>
           <div class="p-head"><span class="p-name">iMENA Test</span></div>
-          <div class="p-desc">A secure online assessment platform for teachers and students to test skills, knowledge, and learning with anti-cheating features.</div>
-          <a class="view-btn" href="https://imena-test.web.app/" target="_blank" rel="noopener">View Project</a>
+          <div class="p-desc">Online assessments and testing for learners and teachers.</div>
+          <a class="view-btn" href="https://imena-test.web.app/" target="_blank" rel="noopener">Open Platform</a>
         </div>
+
         <div class="product-item">
-          <div class="p-head"><span class="p-name">Founder Portfolio</span></div>
-          <div class="p-desc">Explore TUYISENGE Jean Chrisostom's professional portfolio, featuring selected technology projects, web development work, digital skills, and innovation initiatives.</div>
-          <a class="view-btn" href="https://chrisostom.vercel.app/" target="_blank" rel="noopener">View Portfolio</a>
+          <div class="p-cat">School Management Technology</div>
+          <div class="p-head"><span class="p-name">iMENA Smart Attendance</span></div>
+          <div class="p-desc">Digital teacher attendance and CPD attendance management.</div>
+          <a class="view-btn" href="https://smartcpd.vercel.app/" target="_blank" rel="noopener">Open Platform</a>
         </div>
-        <div class="product-item">
-  <div class="p-head">
-    <span class="p-name">KCC 3D</span>
-  </div>
-  <div class="p-desc">
-    An immersive 3D digital experience that recreates Kigali Convention Centre through interactive web technology and realistic virtual environments.
-  </div>
-  <a class="view-btn" href="https://stomcodev.github.io/KCC-3D/" target="_blank" rel="noopener">
-    Explore Project
-  </a>
-</div>
-<div class="product-item">
-  <div class="p-head">
-    <span class="p-name">Kigali Rush</span>
-  </div>
-  <div class="p-desc">An interactive web-based game inspired by Kigali, combining engaging gameplay, immersive visuals, and modern web technology.
-  </div>
-  <a class="view-btn" href="https://stomcodev.github.io/KIGALI-RUSH/" target="_blank" rel="noopener">
-    Play Game
-  </a>
-</div>
+
       </div>
     </div>
   </section>
 
-  <section class="panel" id="vision" data-i="5">
+  <section class="panel" id="projects" data-i="5">
+    <div class="glass">
+      <span class="eyebrow">Projects &amp; Innovation</span>
+      <h2>Creative builds and experiments.</h2>
+      <p>Beyond our core platforms, these projects showcase creativity, technical range, and hands-on experimentation.</p>
+      <div class="products-list">
+
+        <div class="product-item">
+          <div class="p-cat">3D &amp; Interactive Experiences</div>
+          <div class="p-head"><span class="p-name">KCC 3D</span></div>
+          <div class="p-desc">An immersive 3D digital experience that recreates Kigali Convention Centre through interactive web technology and realistic virtual environments.</div>
+          <a class="view-btn" href="https://stomcodev.github.io/KCC-3D/" target="_blank" rel="noopener">Explore Project</a>
+        </div>
+
+        <div class="product-item">
+          <div class="p-cat">Games &amp; Digital Experiences</div>
+          <div class="p-head"><span class="p-name">Kigali Rush</span></div>
+          <div class="p-desc">An interactive web-based game inspired by Kigali, combining engaging gameplay, immersive visuals, and modern web technology.</div>
+          <a class="view-btn" href="https://stomcodev.github.io/KIGALI-RUSH/" target="_blank" rel="noopener">Play Game</a>
+        </div>
+
+        <div class="product-item">
+          <div class="p-cat">Education Initiative</div>
+          <div class="p-head"><span class="p-name">iMENA Trinity College</span></div>
+          <div class="p-desc">An education initiative within the iMENA Hub ecosystem, extending our work in learning and digital skills.</div>
+          <a class="view-btn" href="https://stomcodev.github.io/IMENA-TRINITY-COLLEGE/" target="_blank" rel="noopener">Explore Project</a>
+        </div>
+
+        <div class="product-item">
+          <div class="p-cat">Founder Profile</div>
+          <div class="p-head"><span class="p-name">Founder Portfolio</span></div>
+          <div class="p-desc">Explore TUYISENGE Jean Chrisostom's professional portfolio, featuring selected technology projects, web development work, digital skills, and innovation initiatives.</div>
+          <a class="view-btn" href="https://chrisostom.vercel.app/" target="_blank" rel="noopener">View Portfolio</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="vision" data-i="6">
     <div class="glass vision-block">
       <h2>From Rwanda, building technology for learning, work, creation, and innovation.</h2>
       <p>We believe technology should not be an end in itself. It should open doors — for learners, for workers, for creators. That belief shapes every product we build.</p>
     </div>
   </section>
 
-  <section class="panel" id="founder" data-i="6">
+  <section class="panel" id="founder" data-i="7">
     <div class="glass">
       <span class="eyebrow">Founder</span>
       <h2>The person behind the ecosystem.</h2>
@@ -800,7 +850,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
     </div>
   </section>
 
-  <section class="panel" id="contact" data-i="7">
+  <section class="panel" id="contact" data-i="8">
     <div class="glass">
       <span class="eyebrow">Contact</span>
       <h2>Let's build something together.</h2>
@@ -837,7 +887,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
     </div>
   </section>
 
-  <section class="panel" id="partner" data-i="8">
+  <section class="panel" id="partner" data-i="9">
     <div class="glass">
       <span class="eyebrow">Become a Partner</span>
       <h2>Let's build something that lasts.</h2>
@@ -882,7 +932,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <!-- SUPPORT — last panel; contains the ONLY paypal-container div -->
-  <section class="panel" id="support" data-i="9">
+  <section class="panel" id="support" data-i="10">
     <div class="glass support-panel">
       <span class="eyebrow">Support iMENA Hub</span>
       <h2>Help us reach more learners.</h2>
@@ -931,9 +981,11 @@ button{font:inherit;cursor:pointer;border:none;background:none}
       <ul>
         <li><a href="https://imenalearn.vercel.app/" target="_blank" rel="noopener">iMENA Learn</a></li>
         <li><a href="https://imena-lab.vercel.app/" target="_blank" rel="noopener">iMENA Lab</a></li>
+        <li><a href="https://imenadrive.vercel.app/" target="_blank" rel="noopener">iMENA Drive</a></li>
         <li><a href="https://imena-cv-builder.vercel.app/" target="_blank" rel="noopener">iMENA CV Builder</a></li>
+        <li><a href="http://ishuri-online.vercel.app/" target="_blank" rel="noopener">Ishuri Online</a></li>
         <li><a href="https://imena-test.web.app/" target="_blank" rel="noopener">iMENA Test</a></li>
-        <li><a href="https://chrisostom.vercel.app/" target="_blank" rel="noopener">Founder Portfolio</a></li>
+        <li><a href="https://smartcpd.vercel.app/" target="_blank" rel="noopener">iMENA Smart Attendance</a></li>
       </ul>
     </div>
 
@@ -943,6 +995,7 @@ button{font:inherit;cursor:pointer;border:none;background:none}
         <li><a href="#about">About iMENA Hub</a></li>
         <li><a href="#ecosystem">Our Ecosystem</a></li>
         <li><a href="#products">What We Build</a></li>
+        <li><a href="#projects">Projects &amp; Innovation</a></li>
         <li><a href="#vision">Vision</a></li>
         <li><a href="#founder">Founder</a></li>
         <li><a href="#partner">Become a partner</a></li>
@@ -1672,6 +1725,7 @@ const CAM_KEYS_DESKTOP = [
   { pos:[58,45,105],  tgt:[0,30,0],  offX:15 },
   { pos:[30,42,72],   tgt:[0,30,0],  offX:10 },
   { pos:[75,26,88],   tgt:[0,26,0],  offX:17 },
+  { pos:[-70,34,100], tgt:[0,24,0],  offX:14 },
   { pos:[-120,40,90], tgt:[0,20,0],  offX:15 },
   { pos:[-100,30,120],tgt:[0,22,0],  offX:12 },
   { pos:[0,22,215],   tgt:[0,22,0],  offX:26 },
@@ -1684,6 +1738,7 @@ const CAM_KEYS_MOBILE = [
   { pos:[52, 44, 120], tgt:[0, 28, 0], offX:0 },
   { pos:[32, 42, 105], tgt:[0, 28, 0], offX:0 },
   { pos:[60, 32, 120], tgt:[0, 26, 0], offX:0 },
+  { pos:[-60, 34, 125],tgt:[0, 24, 0], offX:0 },
   { pos:[-95, 38, 120],tgt:[0, 22, 0], offX:0 },
   { pos:[-85, 32, 135],tgt:[0, 24, 0], offX:0 },
   { pos:[0, 26, 165],  tgt:[0, 24, 0], offX:0 },
